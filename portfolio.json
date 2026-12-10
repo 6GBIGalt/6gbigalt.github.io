@@ -1,15 +1,15 @@
 {
   "version": "1.0",
   "nom": "Greg Gargiulo",
-  "role": "AI product builder & développeur full stack",
+  "role": "AI Product Builder",
   "url": "https://6gbigalt.github.io",
   "email": "greg.gargiulo.pro@gmail.com",
   "linkedin": "https://www.linkedin.com/in/g-gargiulo/",
-  "misAJour": "2026-11-24",
+  "misAJour": "2026-12-10",
   "parcours": [
     {
-      "periode": "Janvier 2026 à janvier 2027",
-      "poste": "AI product builder & développeur full stack, en alternance",
+      "periode": "Depuis janvier 2026",
+      "poste": "AI Product Builder",
       "organisation": "Circul'Egg",
       "detail": "Biotech qui valorise les coquilles d'œufs des casseries par un procédé breveté, lauréate du Grand Prix 2023 de l'Académie des technologies."
     },
@@ -23,7 +23,7 @@
       "periode": "Depuis octobre 2025",
       "poste": "Formation de concepteur développeur d'applications",
       "organisation": "Alegria Academy",
-      "detail": "École no-code et IA labellisée Grande École du Numérique. La formation, suivie en alternance chez Circul'Egg, prépare au titre RNCP 37873, de niveau 6 (bac+3/4)."
+      "detail": "École no-code et IA labellisée Grande École du Numérique. La formation prépare au titre RNCP 37873, de niveau 6 (bac+4). Titre en cours, examens en janvier 2027."
     },
     {
       "periode": "Octobre 2024 à septembre 2025",
@@ -33,7 +33,7 @@
     },
     {
       "periode": "Mai 2024 à septembre 2025",
-      "poste": "Consultant commercial",
+      "poste": "Consultant Sales Ops",
       "organisation": "WeSale, Boulogne-Billancourt",
       "detail": "Cabinet spécialisé en performance commerciale et stratégie des ventes. Missions en régie chez ses clients, dont Super Capital et AccessAir."
     },
@@ -74,8 +74,8 @@
       "nom": "ERP Circul'Egg",
       "url": "https://6gbigalt.github.io/projets/erp-circulegg/",
       "resultat": "L'atelier trace chaque lot sur téléphone, de la réception des coquilles à l'expédition",
-      "resume": "Circul'Egg, biotech lauréate du Grand Prix 2023 de l'Académie des technologies, transforme les coquilles d'œufs en ingrédients pour l'industrie. J'ai conçu et développé seul, avec des agents de code, son ERP de production, une application web qui s'installe sur les téléphones de l'atelier et continue de fonctionner sans réseau. Depuis le 5 octobre 2026, les opérateurs y saisissent chaque étape de la fabrication, et la qualité y valide chaque lot avant son départ.",
-      "role": "Conception et développement, seul développeur, avec des agents de code (Claude Code)",
+      "resume": "Circul'Egg, biotech lauréate du Grand Prix 2023 de l'Académie des technologies, transforme les coquilles d'œufs en ingrédients pour l'industrie. J'ai développé tout l'ERP de l'usine avec des agents de code. C'est une application web qui s'installe sur les téléphones de l'atelier et continue de fonctionner sans réseau. Depuis le 5 octobre 2026, les opérateurs y saisissent chaque étape de la fabrication, et la qualité y valide chaque lot avant son départ.",
+      "role": "Conception et développement en autonomie, avec des agents de code (Claude Code)",
       "periode": "Mai à octobre 2026, puis évolutions",
       "statut": "En production depuis le 5 octobre 2026",
       "code": "Privé, dépôt de l'entreprise",
@@ -188,7 +188,7 @@
       "nom": "Onyx",
       "url": "https://6gbigalt.github.io/projets/onyx/",
       "resultat": "Un agent IA personnel qui apprend des corrections qu'on lui fait, consolide sa mémoire chaque jour et agit dans Gmail, Google Agenda et Notion",
-      "resume": "J'ai conçu et développé Onyx seul, avec des agents de code. On lui parle ou on lui écrit ; ce qu'il apprend est rangé dans des notes Markdown que l'on peut ouvrir et corriger. Une fois par jour, il résume ses échanges et transforme les corrections qui se répètent en leçons durables ; une tâche mensuelle compare la note où il se décrit à son comportement récent. Son moteur d'automatisation a été repris dans Nexus.",
+      "resume": "J'ai conçu et développé Onyx en autonomie, avec des agents de code. On lui parle ou on lui écrit ; ce qu'il apprend est rangé dans des notes Markdown que l'on peut ouvrir et corriger. Une fois par jour, il résume ses échanges et transforme les corrections qui se répètent en leçons durables ; une tâche mensuelle compare la note où il se décrit à son comportement récent. Son moteur d'automatisation a été repris dans Nexus.",
       "role": "Conception et développement du moteur (agent, mémoire, voix) avec des agents de code ; interface prototypée avec Lovable, puis reprise",
       "periode": "Mai à juillet 2026",
       "statut": "Prototype fonctionnel, multi-utilisateur",
